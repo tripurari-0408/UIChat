@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+.list-logo{
+    width: 18px;
+    height: 18px;
+    margin: 4px;
+}
